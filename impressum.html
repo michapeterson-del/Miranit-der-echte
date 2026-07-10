@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Impressum — Miranti GmbH &amp; Co. KG</title>
+<title data-i18n="impressum.title">Impressum — Miranti GmbH &amp; Co. KG</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z' fill='%237cb342'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -14,30 +14,26 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html">
-      <svg class="brand-mark" viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z" fill="#7cb342"/>
-        <path d="M8 30c6-2 12-6 16-12" stroke="#5e8f2f" stroke-width="1.6" stroke-linecap="round"/>
-      </svg>
-      <span class="brand-text">
-        <span class="name">Miranti</span>
-        <span class="tagline">Produktionsanlagen · Rohstoffe · Ingredienzien</span>
-      </span>
+      <img class="brand-logo" src="images/logo.png" alt="Miranti GmbH &amp; Co. KG">
     </a>
     <nav class="main-nav">
-      <a href="index.html">Unternehmen</a>
-      <a href="rohstoffe.html">Rohstoffe</a>
-      <a href="produktionslinien.html">Produktionslinien</a>
-      <a href="kontakt.html">Kontakt</a>
+      <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a>
+      <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a>
+      <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a>
+      <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a>
     </nav>
     <div class="header-actions">
-      <span class="lang-pill"><span class="dot"></span>DE</span>
-      <a class="icon-btn" href="index.html" aria-label="Startseite" title="Startseite">
+      <div class="lang-switch">
+        <button class="lang-btn" data-lang="de">DE</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+      </div>
+      <a class="icon-btn" href="index.html" data-i18n-aria="header.home.title" data-i18n-title="header.home.title" aria-label="Startseite" title="Startseite">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
       </a>
-      <a class="icon-btn" href="kontakt.html" aria-label="Kontakt" title="Kontakt">
+      <a class="icon-btn" href="kontakt.html" data-i18n-aria="header.kontakt.title" data-i18n-title="header.kontakt.title" aria-label="Kontakt" title="Kontakt">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
       </a>
-      <button class="nav-toggle" aria-label="Menü öffnen">
+      <button class="nav-toggle" data-i18n-aria="nav.toggle.label" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
@@ -46,34 +42,34 @@
 
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Rechtliches</span>
-    <h1>Impressum</h1>
+    <span class="eyebrow" data-i18n="impressum.eyebrow">Rechtliches</span>
+    <h1 data-i18n="impressum.h1">Impressum</h1>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
     <div class="contact-card" style="max-width:720px;">
-      <h3>Angaben gemäß § 5 TMG</h3>
+      <h3 data-i18n="impressum.s1.title">Angaben gemäß § 5 TMG</h3>
       <p>Miranti GmbH &amp; Co. KG<br>Musterstraße 12<br>12345 Musterstadt<br>Deutschland</p>
-      <h3 style="margin-top:28px;">Kontakt</h3>
+      <h3 style="margin-top:28px;" data-i18n="impressum.s2.title">Kontakt</h3>
       <p>Telefon: +49 (0) 00 000 000<br>E-Mail: info@miranti.net</p>
-      <h3 style="margin-top:28px;">Vertreten durch</h3>
-      <p>Die Geschäftsführung der Miranti GmbH &amp; Co. KG</p>
-      <h3 style="margin-top:28px;">Handelsregister</h3>
+      <h3 style="margin-top:28px;" data-i18n="impressum.s3.title">Vertreten durch</h3>
+      <p data-i18n="impressum.s3.text">Die Geschäftsführung der Miranti GmbH &amp; Co. KG</p>
+      <h3 style="margin-top:28px;" data-i18n="impressum.s4.title">Handelsregister</h3>
       <p>Registergericht: Amtsgericht Musterstadt<br>Registernummer: HRA 00000</p>
-      <p style="margin-top:28px; color:var(--color-muted); font-size:0.85rem;">Dies ist eine Platzhalterseite im Rahmen des Website-Redesigns. Bitte die tatsächlichen Firmendaten ergänzen.</p>
+      <p style="margin-top:28px; color:var(--color-muted); font-size:0.85rem;" data-i18n="impressum.note">Dies ist eine Platzhalterseite im Rahmen des Website-Redesigns. Bitte die tatsächlichen Firmendaten ergänzen.</p>
     </div>
   </div>
 </section>
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <a href="index.html">Unternehmen</a><span class="sep">•</span>
-    <a href="rohstoffe.html">Rohstoffe</a><span class="sep">•</span>
-    <a href="produktionslinien.html">Produktionslinien</a><span class="sep">•</span>
-    <a href="kontakt.html">Kontakt</a><span class="sep">•</span>
-    <a href="impressum.html">Impressum</a>
+    <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a><span class="sep">•</span>
+    <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a><span class="sep">•</span>
+    <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a><span class="sep">•</span>
+    <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a><span class="sep">•</span>
+    <a href="impressum.html" data-i18n="nav.impressum">Impressum</a>
   </div>
   <p class="footer-bottom">© 2026 Miranti GmbH &amp; Co. KG</p>
 </footer>

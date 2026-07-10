@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Produktionslinien — Miranti GmbH &amp; Co. KG</title>
+<title data-i18n="produktion.title">Produktionslinien — Miranti GmbH &amp; Co. KG</title>
 <meta name="description" content="Produktionslinien für Biscuit, Dragee, Karamell und Pralinen von Miranti GmbH & Co. KG.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z' fill='%237cb342'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,86 +15,92 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html">
-      <svg class="brand-mark" viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z" fill="#7cb342"/>
-        <path d="M8 30c6-2 12-6 16-12" stroke="#5e8f2f" stroke-width="1.6" stroke-linecap="round"/>
-      </svg>
-      <span class="brand-text">
-        <span class="name">Miranti</span>
-        <span class="tagline">Produktionsanlagen · Rohstoffe · Ingredienzien</span>
-      </span>
+      <img class="brand-logo" src="images/logo.png" alt="Miranti GmbH &amp; Co. KG">
     </a>
     <nav class="main-nav">
-      <a href="index.html">Unternehmen</a>
-      <a href="rohstoffe.html">Rohstoffe</a>
-      <a href="produktionslinien.html" class="active">Produktionslinien</a>
-      <a href="kontakt.html">Kontakt</a>
+      <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a>
+      <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a>
+      <a href="produktionslinien.html" class="active" data-i18n="nav.produktion">Produktionslinien</a>
+      <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a>
     </nav>
     <div class="header-actions">
-      <span class="lang-pill"><span class="dot"></span>DE</span>
-      <a class="icon-btn" href="index.html" aria-label="Startseite" title="Startseite">
+      <div class="lang-switch">
+        <button class="lang-btn" data-lang="de">DE</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+      </div>
+      <a class="icon-btn" href="index.html" data-i18n-aria="header.home.title" data-i18n-title="header.home.title" aria-label="Startseite" title="Startseite">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
       </a>
-      <a class="icon-btn" href="kontakt.html" aria-label="Kontakt" title="Kontakt">
+      <a class="icon-btn" href="kontakt.html" data-i18n-aria="header.kontakt.title" data-i18n-title="header.kontakt.title" aria-label="Kontakt" title="Kontakt">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
       </a>
-      <button class="nav-toggle" aria-label="Menü öffnen">
+      <button class="nav-toggle" data-i18n-aria="nav.toggle.label" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero has-photo">
+  <div class="hero-media"><img src="images/produktion-ernte.jpg" alt="" loading="eager"></div>
   <div class="wrap">
-    <span class="eyebrow">Anlagenbau</span>
-    <h1>Produktionslinien</h1>
-    <p>Zuverlässige Produktionsanlagen für Biscuit, Dragee, Karamell, Pralinen und weitere Süßwaren — abgestimmt auf Ihre gewünschte Kapazität.</p>
+    <span class="eyebrow" data-i18n="produktion.eyebrow">Anlagenbau</span>
+    <h1 data-i18n="produktion.h1">Produktionslinien</h1>
+    <p data-i18n="produktion.lead">Zuverlässige Produktionsanlagen für Biscuit, Dragee, Karamell, Pralinen und weitere Süßwaren — abgestimmt auf Ihre gewünschte Kapazität.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
+    <div class="split-media-grid" style="margin-bottom:64px;">
+      <div class="split-media-photo"><img src="images/produktion-roester.jpg" alt="Röstanlage"></div>
+      <div>
+        <span class="eyebrow" data-i18n="produktion.intro.eyebrow">Von der Ernte zur Anlage</span>
+        <h2 data-i18n="produktion.intro.h2">Rohstoff trifft Technik</h2>
+        <p data-i18n="produktion.intro.text">Unsere Produktionslinien verarbeiten Rohstoffe direkt von der Quelle — von der Getreideernte bis zur fertig gerösteten Zutat — in modernen, effizienten Anlagen.</p>
+      </div>
+    </div>
+
     <div class="layout-grid">
       <aside class="side-nav">
-        <a class="cat-link tab-green" href="produktionslinien.html">Produktionslinien</a>
-        <a class="cat-link tab-wine" href="rohstoffe.html">Rohstoffe</a>
+        <a class="cat-link tab-green" href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a>
+        <a class="cat-link tab-wine" href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a>
       </aside>
 
       <div class="item-grid">
         <article class="item-card line-card" id="biscuit">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="30" width="52" height="42" rx="6"/><circle cx="50" cy="51" r="13" fill="#fff" opacity="0.2"/><circle cx="50" cy="51" r="6" fill="#fff" opacity="0.4"/><path d="M32 22v6M44 22v6M56 22v6M68 22v6" opacity="0.6"/></svg></div>
           <div class="item-body">
-            <h4>Biscuit</h4>
-            <p>Gas- und elektrische Backöfen für Kekse und Biscuits.</p>
-            <span class="capacity">500–2000 kg / Stunde</span>
+            <h4 data-i18n="produktion.item.biscuit.title">Biscuit</h4>
+            <p data-i18n="produktion.item.biscuit.desc">Gas- und elektrische Backöfen für Kekse und Biscuits.</p>
+            <span class="capacity" data-i18n="produktion.item.biscuit.capacity">500–2000 kg / Stunde</span>
           </div>
         </article>
 
         <article class="item-card line-card" id="dragee">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="30" rx="26" ry="10"/><path d="M24 30v26c0 5 12 10 26 10s26-5 26-10V30"/><circle cx="40" cy="46" r="4" fill="#fff" stroke="none" opacity="0.6"/><circle cx="52" cy="52" r="4" fill="#fff" stroke="none" opacity="0.6"/><circle cx="60" cy="42" r="4" fill="#fff" stroke="none" opacity="0.6"/></svg></div>
           <div class="item-body">
-            <h4>Dragee</h4>
-            <p>Zucker- und Schokoladen-Dragee-Anlagen für gleichmäßige Umhüllung.</p>
-            <span class="capacity">200–3000 kg / Stunde</span>
+            <h4 data-i18n="produktion.item.dragee.title">Dragee</h4>
+            <p data-i18n="produktion.item.dragee.desc">Zucker- und Schokoladen-Dragee-Anlagen für gleichmäßige Umhüllung.</p>
+            <span class="capacity" data-i18n="produktion.item.dragee.capacity">200–3000 kg / Stunde</span>
           </div>
         </article>
 
         <article class="item-card line-card" id="karamell">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="38" width="22" height="22" rx="3" fill="#fff" opacity="0.25"/><rect x="52" y="38" width="22" height="22" rx="3" fill="#fff" opacity="0.4"/><path d="M49 28v44" opacity="0.6"/><path d="M40 30h18" opacity="0.5"/></svg></div>
           <div class="item-body">
-            <h4>Karamell</h4>
-            <p>Gefüllte und laminierte Karamellen aus modernen Fertigungslinien.</p>
-            <span class="capacity">500–2000 kg / Stunde</span>
+            <h4 data-i18n="produktion.item.karamell.title">Karamell</h4>
+            <p data-i18n="produktion.item.karamell.desc">Gefüllte und laminierte Karamellen aus modernen Fertigungslinien.</p>
+            <span class="capacity" data-i18n="produktion.item.karamell.capacity">500–2000 kg / Stunde</span>
           </div>
         </article>
 
         <article class="item-card line-card" id="pralinen">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="52" width="56" height="16" rx="4"/><path d="M32 52a8 8 0 0 1 16 0M52 52a8 8 0 0 1 16 0" fill="#fff" opacity="0.25"/><circle cx="40" cy="38" r="9" fill="#fff" opacity="0.3"/><circle cx="60" cy="38" r="9" fill="#fff" opacity="0.3"/></svg></div>
           <div class="item-body">
-            <h4>Pralinen</h4>
-            <p>Pralinenlinien mit Kaltstempel-Hülse für feine Füllungen und formschöne Ergebnisse.</p>
-            <span class="capacity">Kaltstempel-Verfahren</span>
+            <h4 data-i18n="produktion.item.pralinen.title">Pralinen</h4>
+            <p data-i18n="produktion.item.pralinen.desc">Pralinenlinien mit Kaltstempel-Hülse für feine Füllungen und formschöne Ergebnisse.</p>
+            <span class="capacity" data-i18n="produktion.item.pralinen.capacity">Kaltstempel-Verfahren</span>
           </div>
         </article>
       </div>
@@ -104,11 +110,11 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <a href="index.html">Unternehmen</a><span class="sep">•</span>
-    <a href="rohstoffe.html">Rohstoffe</a><span class="sep">•</span>
-    <a href="produktionslinien.html">Produktionslinien</a><span class="sep">•</span>
-    <a href="kontakt.html">Kontakt</a><span class="sep">•</span>
-    <a href="impressum.html">Impressum</a>
+    <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a><span class="sep">•</span>
+    <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a><span class="sep">•</span>
+    <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a><span class="sep">•</span>
+    <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a><span class="sep">•</span>
+    <a href="impressum.html" data-i18n="nav.impressum">Impressum</a>
   </div>
   <p class="footer-bottom">© 2026 Miranti GmbH &amp; Co. KG</p>
 </footer>

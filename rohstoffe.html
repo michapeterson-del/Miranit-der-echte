@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rohstoffe — Miranti GmbH &amp; Co. KG</title>
+<title data-i18n="rohstoffe.title">Rohstoffe — Miranti GmbH &amp; Co. KG</title>
 <meta name="description" content="Kakao, Zucker, Fette, Geliermittel, Ingredienzen, Milchpulver, Nüsse, Texturierungsmittel, Trockenfrüchte und Glasur von Miranti.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z' fill='%237cb342'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,152 +15,160 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html">
-      <svg class="brand-mark" viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z" fill="#7cb342"/>
-        <path d="M8 30c6-2 12-6 16-12" stroke="#5e8f2f" stroke-width="1.6" stroke-linecap="round"/>
-      </svg>
-      <span class="brand-text">
-        <span class="name">Miranti</span>
-        <span class="tagline">Produktionsanlagen · Rohstoffe · Ingredienzien</span>
-      </span>
+      <img class="brand-logo" src="images/logo.png" alt="Miranti GmbH &amp; Co. KG">
     </a>
     <nav class="main-nav">
-      <a href="index.html">Unternehmen</a>
-      <a href="rohstoffe.html" class="active">Rohstoffe</a>
-      <a href="produktionslinien.html">Produktionslinien</a>
-      <a href="kontakt.html">Kontakt</a>
+      <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a>
+      <a href="rohstoffe.html" class="active" data-i18n="nav.rohstoffe">Rohstoffe</a>
+      <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a>
+      <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a>
     </nav>
     <div class="header-actions">
-      <span class="lang-pill"><span class="dot"></span>DE</span>
-      <a class="icon-btn" href="index.html" aria-label="Startseite" title="Startseite">
+      <div class="lang-switch">
+        <button class="lang-btn" data-lang="de">DE</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+      </div>
+      <a class="icon-btn" href="index.html" data-i18n-aria="header.home.title" data-i18n-title="header.home.title" aria-label="Startseite" title="Startseite">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
       </a>
-      <a class="icon-btn" href="kontakt.html" aria-label="Kontakt" title="Kontakt">
+      <a class="icon-btn" href="kontakt.html" data-i18n-aria="header.kontakt.title" data-i18n-title="header.kontakt.title" aria-label="Kontakt" title="Kontakt">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
       </a>
-      <button class="nav-toggle" aria-label="Menü öffnen">
+      <button class="nav-toggle" data-i18n-aria="nav.toggle.label" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero has-photo">
+  <div class="hero-media"><img src="images/rohstoffe-kakao.jpg" alt="" loading="eager"></div>
   <div class="wrap">
-    <span class="eyebrow">Sortiment</span>
-    <h1>Rohstoffe</h1>
-    <p>Von Kakao bis Glasur — wir beliefern Sie mit qualitativ hochwertigen Rohstoffen für die Süßwaren- und Lebensmittelindustrie.</p>
+    <span class="eyebrow" data-i18n="rohstoffe.eyebrow">Sortiment</span>
+    <h1 data-i18n="rohstoffe.h1">Rohstoffe</h1>
+    <p data-i18n="rohstoffe.lead">Von Kakao bis Glasur — wir beliefern Sie mit qualitativ hochwertigen Rohstoffen für die Süßwaren- und Lebensmittelindustrie.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
+    <div class="feature-photo-grid">
+      <figure class="feature-photo">
+        <img src="images/rohstoffe-kakao.jpg" alt="Kakaobohnen">
+        <figcaption data-i18n="rohstoffe.photo1.caption">Kakao &amp; Rohkakao</figcaption>
+      </figure>
+      <figure class="feature-photo">
+        <img src="images/rohstoffe-buchweizen.jpg" alt="Buchweizen">
+        <figcaption data-i18n="rohstoffe.photo2.caption">Getreide &amp; Buchweizen</figcaption>
+      </figure>
+    </div>
+
     <div class="layout-grid">
       <aside class="side-nav">
-        <a class="cat-link tab-wine" href="rohstoffe.html">Rohstoffe</a>
-        <a class="cat-link tab-green" href="produktionslinien.html">Produktionslinien</a>
+        <a class="cat-link tab-wine" href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a>
+        <a class="cat-link tab-green" href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a>
         <nav class="sub-list">
-          <a href="#kakao">Kakao</a>
-          <a href="#zucker">Zucker</a>
-          <a href="#fette">Fette</a>
-          <a href="#geliermittel">Geliermittel</a>
-          <a href="#ingredienzen">Ingredienzen</a>
-          <a href="#milchpulver">Milchpulver</a>
-          <a href="#nuesse">Nüsse</a>
-          <a href="#texturierungsmittel">Texturierungsmittel</a>
-          <a href="#trockenfruechte">Trockenfrüchte</a>
-          <a href="#glasur">Glasur</a>
+          <a href="#kakao" data-i18n="rohstoffe.item.kakao.title">Kakao</a>
+          <a href="#zucker" data-i18n="rohstoffe.item.zucker.title">Zucker</a>
+          <a href="#fette" data-i18n="rohstoffe.item.fette.title">Fette</a>
+          <a href="#geliermittel" data-i18n="rohstoffe.item.geliermittel.title">Geliermittel</a>
+          <a href="#ingredienzen" data-i18n="rohstoffe.item.ingredienzen.title">Ingredienzen</a>
+          <a href="#milchpulver" data-i18n="rohstoffe.item.milchpulver.title">Milchpulver</a>
+          <a href="#nuesse" data-i18n="rohstoffe.item.nuesse.title">Nüsse</a>
+          <a href="#texturierungsmittel" data-i18n="rohstoffe.item.texturierungsmittel.title">Texturierungsmittel</a>
+          <a href="#trockenfruechte" data-i18n="rohstoffe.item.trockenfruechte.title">Trockenfrüchte</a>
+          <a href="#glasur" data-i18n="rohstoffe.item.glasur.title">Glasur</a>
         </nav>
       </aside>
 
       <div class="item-grid">
         <article class="item-card" id="kakao">
-          <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 15c14 6 22 20 18 36-4 15-20 24-34 19-13-5-19-20-14-34C24 24 36 12 50 15z"/><path d="M50 15c-3 12-3 24 0 36M38 20c4 10 4 22 2 32M62 20c-4 10-4 22-2 32" stroke-width="1.6" opacity="0.7"/><circle cx="46" cy="46" r="4" fill="#fff" stroke="none" opacity="0.85"/><circle cx="56" cy="52" r="4" fill="#fff" stroke="none" opacity="0.85"/></svg></div>
+          <div class="item-media has-photo"><img src="images/rohstoffe-kakao.jpg" alt=""></div>
           <div class="item-body">
-            <h4>Kakaobohnen / Kakaopulver</h4>
-            <p>Sorgfältig ausgewählte Kakaobohnen und -pulver für Schokolade und Kakaoprodukte.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.kakao.title">Kakaobohnen / Kakaopulver</h4>
+            <p data-i18n="rohstoffe.item.kakao.desc">Sorgfältig ausgewählte Kakaobohnen und -pulver für Schokolade und Kakaoprodukte.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="zucker">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="28" y="46" width="26" height="26" rx="3" transform="rotate(-8 41 59)" fill="#fff" opacity="0.15"/><rect x="48" y="40" width="26" height="26" rx="3" transform="rotate(6 61 53)" fill="#fff" opacity="0.25"/><rect x="38" y="22" width="24" height="24" rx="3" fill="#fff" opacity="0.4"/><path d="M76 20l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#fff" stroke="none" opacity="0.9"/></svg></div>
           <div class="item-body">
-            <h4>Zucker</h4>
-            <p>Kristall-, Puder- und Spezialzucker in gleichbleibender Qualität für jede Rezeptur.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.zucker.title">Zucker</h4>
+            <p data-i18n="rohstoffe.item.zucker.desc">Kristall-, Puder- und Spezialzucker in gleichbleibender Qualität für jede Rezeptur.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="fette">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M44 18h12v10l8 10v34a6 6 0 0 1-6 6H42a6 6 0 0 1-6-6V38l8-10V18z"/><path d="M40 30h20"/><path d="M50 52c4 4 8 8 8 13a8 8 0 1 1-16 0c0-5 4-9 8-13z" fill="#fff" opacity="0.3"/></svg></div>
           <div class="item-body">
-            <h4>Fette</h4>
-            <p>Pflanzliche Fette und Öle, abgestimmt auf Textur, Schmelzverhalten und Haltbarkeit.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.fette.title">Fette</h4>
+            <p data-i18n="rohstoffe.item.fette.desc">Pflanzliche Fette und Öle, abgestimmt auf Textur, Schmelzverhalten und Haltbarkeit.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="geliermittel">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M30 40h40v28a10 10 0 0 1-10 10H40a10 10 0 0 1-10-10V40z"/><path d="M30 46c4-3 8-3 12 0s8 3 12 0 8-3 12 0 4 3 4 3" opacity="0.75"/><path d="M38 28h24l-3 12H41z" fill="#fff" opacity="0.25"/></svg></div>
           <div class="item-body">
-            <h4>Geliermittel</h4>
-            <p>Pektin, Gelatine und weitere Geliermittel für Konsistenz und Bissfestigkeit.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.geliermittel.title">Geliermittel</h4>
+            <p data-i18n="rohstoffe.item.geliermittel.desc">Pektin, Gelatine und weitere Geliermittel für Konsistenz und Bissfestigkeit.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="ingredienzen">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M42 16h16M45 16v20l-16 30a6 6 0 0 0 5 9h32a6 6 0 0 0 5-9L55 36V16"/><path d="M38 58h24" opacity="0.6"/><circle cx="42" cy="70" r="2.6" fill="#fff" stroke="none"/><circle cx="52" cy="76" r="2.2" fill="#fff" stroke="none"/><circle cx="60" cy="68" r="2.8" fill="#fff" stroke="none"/></svg></div>
           <div class="item-body">
-            <h4>Ingredienzen</h4>
-            <p>Aromen, Farbstoffe und funktionelle Zutaten für individuelle Rezepturen.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.ingredienzen.title">Ingredienzen</h4>
+            <p data-i18n="rohstoffe.item.ingredienzen.desc">Aromen, Farbstoffe und funktionelle Zutaten für individuelle Rezepturen.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="milchpulver">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M38 24h24v10l6 8v34a4 4 0 0 1-4 4H36a4 4 0 0 1-4-4V42l6-8V24z"/><path d="M38 24l6-8h12l6 8"/><circle cx="50" cy="58" r="9" fill="#fff" opacity="0.25"/></svg></div>
           <div class="item-body">
-            <h4>Milchpulver</h4>
-            <p>Voll- und Magermilchpulver für Schokoladen-, Karamell- und Füllmassen.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.milchpulver.title">Milchpulver</h4>
+            <p data-i18n="rohstoffe.item.milchpulver.desc">Voll- und Magermilchpulver für Schokoladen-, Karamell- und Füllmassen.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="nuesse">
-          <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M42 34c-8 6-10 18-4 28 5 8 16 10 23 4 8-6 9-19 2-28-6-8-14-9-21-4z"/><path d="M42 34c2-6 8-10 14-10"/><ellipse cx="64" cy="60" rx="10" ry="13" fill="#fff" opacity="0.2" transform="rotate(20 64 60)"/></svg></div>
+          <div class="item-media has-photo"><img src="images/rohstoffe-buchweizen.jpg" alt=""></div>
           <div class="item-body">
-            <h4>Nüsse</h4>
-            <p>Haselnüsse, Mandeln und weitere Nussarten — ganz, gehackt oder als Paste.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.nuesse.title">Nüsse</h4>
+            <p data-i18n="rohstoffe.item.nuesse.desc">Haselnüsse, Mandeln und weitere Nussarten — ganz, gehackt oder als Paste.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="texturierungsmittel">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="54" width="48" height="14" rx="6" fill="#fff" opacity="0.18"/><rect x="30" y="38" width="40" height="14" rx="6" fill="#fff" opacity="0.28"/><rect x="34" y="22" width="32" height="14" rx="6" fill="#fff" opacity="0.42"/></svg></div>
           <div class="item-body">
-            <h4>Texturierungsmittel</h4>
-            <p>Stabilisatoren und Emulgatoren für die perfekte Konsistenz Ihrer Produkte.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.texturierungsmittel.title">Texturierungsmittel</h4>
+            <p data-i18n="rohstoffe.item.texturierungsmittel.desc">Stabilisatoren und Emulgatoren für die perfekte Konsistenz Ihrer Produkte.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="trockenfruechte">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="52" r="12" fill="#fff" opacity="0.25"/><circle cx="58" cy="46" r="10" fill="#fff" opacity="0.32"/><circle cx="52" cy="66" r="9" fill="#fff" opacity="0.2"/><path d="M50 30v8M50 30c-4-4-8-4-10 0"/></svg></div>
           <div class="item-body">
-            <h4>Trockenfrüchte</h4>
-            <p>Rosinen, Cranberrys und weitere Trockenfrüchte als natürliche Zutat.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.trockenfruechte.title">Trockenfrüchte</h4>
+            <p data-i18n="rohstoffe.item.trockenfruechte.desc">Rosinen, Cranberrys und weitere Trockenfrüchte als natürliche Zutat.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
 
         <article class="item-card" id="glasur">
           <div class="item-media"><svg viewBox="0 0 100 100" width="100" height="100" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M26 46c4-16 16-26 24-26s20 10 24 26c3 13-8 24-24 24s-27-11-24-24z" fill="#fff" opacity="0.15"/><path d="M30 44c6-4 10 2 16-2s10-6 16-2 8 4 8 4"/><path d="M40 58c2 6 2 10 0 14M52 60c1 5 1 9 0 13M62 58c2 5 2 9 0 13" opacity="0.7"/></svg></div>
           <div class="item-body">
-            <h4>Glasur</h4>
-            <p>Kakao- und Fettglasuren für den glänzenden letzten Schliff.</p>
-            <a class="more" href="kontakt.html">mehr Infos →</a>
+            <h4 data-i18n="rohstoffe.item.glasur.title">Glasur</h4>
+            <p data-i18n="rohstoffe.item.glasur.desc">Kakao- und Fettglasuren für den glänzenden letzten Schliff.</p>
+            <a class="more" href="kontakt.html" data-i18n="rohstoffe.more">mehr Infos →</a>
           </div>
         </article>
       </div>
@@ -170,11 +178,11 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <a href="index.html">Unternehmen</a><span class="sep">•</span>
-    <a href="rohstoffe.html">Rohstoffe</a><span class="sep">•</span>
-    <a href="produktionslinien.html">Produktionslinien</a><span class="sep">•</span>
-    <a href="kontakt.html">Kontakt</a><span class="sep">•</span>
-    <a href="impressum.html">Impressum</a>
+    <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a><span class="sep">•</span>
+    <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a><span class="sep">•</span>
+    <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a><span class="sep">•</span>
+    <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a><span class="sep">•</span>
+    <a href="impressum.html" data-i18n="nav.impressum">Impressum</a>
   </div>
   <p class="footer-bottom">© 2026 Miranti GmbH &amp; Co. KG</p>
 </footer>
