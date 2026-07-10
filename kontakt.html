@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kontakt — Miranti GmbH &amp; Co. KG</title>
+<title data-i18n="kontakt.title">Kontakt — Miranti GmbH &amp; Co. KG</title>
 <meta name="description" content="Kontaktieren Sie Miranti GmbH & Co. KG für Rohstoffe und Produktionsanlagen.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z' fill='%237cb342'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,30 +15,26 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html">
-      <svg class="brand-mark" viewBox="0 0 48 48" width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M24 4C12 8 6 18 8 30c8 4 20 4 28-6 4-8 2-16-4-20-2 6-4 10-8 14 0-6 0-10 0-14z" fill="#7cb342"/>
-        <path d="M8 30c6-2 12-6 16-12" stroke="#5e8f2f" stroke-width="1.6" stroke-linecap="round"/>
-      </svg>
-      <span class="brand-text">
-        <span class="name">Miranti</span>
-        <span class="tagline">Produktionsanlagen · Rohstoffe · Ingredienzien</span>
-      </span>
+      <img class="brand-logo" src="images/logo.png" alt="Miranti GmbH &amp; Co. KG">
     </a>
     <nav class="main-nav">
-      <a href="index.html">Unternehmen</a>
-      <a href="rohstoffe.html">Rohstoffe</a>
-      <a href="produktionslinien.html">Produktionslinien</a>
-      <a href="kontakt.html" class="active">Kontakt</a>
+      <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a>
+      <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a>
+      <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a>
+      <a href="kontakt.html" class="active" data-i18n="nav.kontakt">Kontakt</a>
     </nav>
     <div class="header-actions">
-      <span class="lang-pill"><span class="dot"></span>DE</span>
-      <a class="icon-btn" href="index.html" aria-label="Startseite" title="Startseite">
+      <div class="lang-switch">
+        <button class="lang-btn" data-lang="de">DE</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+      </div>
+      <a class="icon-btn" href="index.html" data-i18n-aria="header.home.title" data-i18n-title="header.home.title" aria-label="Startseite" title="Startseite">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
       </a>
-      <a class="icon-btn" href="kontakt.html" aria-label="Kontakt" title="Kontakt">
+      <a class="icon-btn" href="kontakt.html" data-i18n-aria="header.kontakt.title" data-i18n-title="header.kontakt.title" aria-label="Kontakt" title="Kontakt">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
       </a>
-      <button class="nav-toggle" aria-label="Menü öffnen">
+      <button class="nav-toggle" data-i18n-aria="nav.toggle.label" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
@@ -47,9 +43,9 @@
 
 <section class="page-hero">
   <div class="wrap">
-    <span class="eyebrow">Sprechen Sie mit uns</span>
-    <h1>Kontakt</h1>
-    <p>Haben Sie Fragen zu unseren Rohstoffen oder Produktionslinien? Wir freuen uns auf Ihre Nachricht.</p>
+    <span class="eyebrow" data-i18n="kontakt.eyebrow">Sprechen Sie mit uns</span>
+    <h1 data-i18n="kontakt.h1">Kontakt</h1>
+    <p data-i18n="kontakt.lead">Haben Sie Fragen zu unseren Rohstoffen oder Produktionslinien? Wir freuen uns auf Ihre Nachricht.</p>
   </div>
 </section>
 
@@ -57,72 +53,65 @@
   <div class="wrap">
     <div class="contact-grid">
       <div class="contact-card">
-        <h3 style="margin-bottom:20px;">Schreiben Sie uns</h3>
-        <form class="form-grid" onsubmit="event.preventDefault(); this.reset(); alert('Vielen Dank für Ihre Nachricht!');">
+        <h3 style="margin-bottom:20px;" data-i18n="kontakt.form.title">Schreiben Sie uns</h3>
+        <form class="form-grid" id="kontakt-form">
           <div class="form-row">
             <div>
-              <label for="name">Name</label>
-              <input id="name" type="text" placeholder="Ihr Name" required>
+              <label for="name" data-i18n="kontakt.form.name">Name</label>
+              <input id="name" type="text" data-i18n-placeholder="kontakt.form.name.placeholder" placeholder="Ihr Name" required>
             </div>
             <div>
-              <label for="firma">Unternehmen</label>
-              <input id="firma" type="text" placeholder="Firmenname">
+              <label for="firma" data-i18n="kontakt.form.firma">Unternehmen</label>
+              <input id="firma" type="text" data-i18n-placeholder="kontakt.form.firma.placeholder" placeholder="Firmenname">
             </div>
           </div>
           <div class="form-row">
             <div>
-              <label for="email">E-Mail</label>
+              <label for="email" data-i18n="kontakt.form.email">E-Mail</label>
               <input id="email" type="email" placeholder="name@firma.de" required>
             </div>
             <div>
-              <label for="telefon">Telefon</label>
+              <label for="telefon" data-i18n="kontakt.form.telefon">Telefon</label>
               <input id="telefon" type="tel" placeholder="+49 ...">
             </div>
           </div>
           <div>
-            <label for="thema">Interesse</label>
+            <label for="thema" data-i18n="kontakt.form.thema">Interesse</label>
             <select id="thema">
-              <option>Rohstoffe</option>
-              <option>Produktionslinien</option>
-              <option>Sonstiges</option>
+              <option data-i18n="kontakt.form.thema.rohstoffe">Rohstoffe</option>
+              <option data-i18n="kontakt.form.thema.produktion">Produktionslinien</option>
+              <option data-i18n="kontakt.form.thema.sonstiges">Sonstiges</option>
             </select>
           </div>
           <div>
-            <label for="nachricht">Nachricht</label>
-            <textarea id="nachricht" placeholder="Ihre Nachricht an uns" required></textarea>
+            <label for="nachricht" data-i18n="kontakt.form.nachricht">Nachricht</label>
+            <textarea id="nachricht" data-i18n-placeholder="kontakt.form.nachricht.placeholder" placeholder="Ihre Nachricht an uns" required></textarea>
           </div>
-          <button class="btn btn-primary" type="submit" style="justify-self:start;">Nachricht senden</button>
+          <button class="btn btn-primary" type="submit" style="justify-self:start;" data-i18n="kontakt.form.submit">Nachricht senden</button>
         </form>
       </div>
 
       <div class="contact-card">
-        <div class="contact-art-banner">
-          <svg viewBox="0 0 200 100" width="200" height="100" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="20" y="28" width="56" height="40" rx="6" fill="#fff" opacity="0.14"/>
-            <path d="M20 32l28 20 28-20"/>
-            <path d="M110 20c12 0 20 9 20 20 0 14-20 34-20 34s-20-20-20-34c0-11 8-20 20-20z" fill="#fff" opacity="0.2"/>
-            <circle cx="110" cy="40" r="7" fill="#fff" stroke="none" opacity="0.7"/>
-            <rect x="150" y="46" width="30" height="24" rx="4" fill="#fff" opacity="0.16"/>
-            <path d="M150 54h30M165 46v24" opacity="0.55"/>
-          </svg>
+        <div class="contact-art-banner has-photo">
+          <img src="images/kontakt-handschlag.jpg" alt="">
         </div>
-        <h3 style="margin-bottom:20px;">Miranti GmbH &amp; Co. KG</h3>
+        <h3 style="margin-bottom:20px;" data-i18n="kontakt.info.title">Miranti GmbH &amp; Co. KG</h3>
         <ul class="contact-list">
           <li>
             <span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <div><strong>Adresse</strong><span>Musterstraße 12, 12345 Musterstadt, Deutschland</span></div>
+            <div><strong data-i18n="kontakt.info.address.label">Adresse</strong><span data-i18n="kontakt.info.address.value">Musterstraße 12, 12345 Musterstadt, Deutschland</span></div>
           </li>
           <li>
             <span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 2.9a2 2 0 0 1-.5 2.1L7.9 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.5 2.9.6a2 2 0 0 1 1.8 2.1z"/></svg></span>
-            <div><strong>Telefon</strong><a href="tel:+490000000000">+49 (0) 00 000 000</a></div>
+            <div><strong data-i18n="kontakt.info.phone.label">Telefon</strong><a href="tel:+490000000000">+49 (0) 00 000 000</a></div>
           </li>
           <li>
             <span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-            <div><strong>E-Mail</strong><a href="mailto:info@miranti.net">info@miranti.net</a></div>
+            <div><strong data-i18n="kontakt.info.email.label">E-Mail</strong><a href="mailto:info@miranti.net">info@miranti.net</a></div>
           </li>
           <li>
             <span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
-            <div><strong>Erreichbarkeit</strong><span>Mo–Fr, 9:00–17:00 Uhr</span></div>
+            <div><strong data-i18n="kontakt.info.hours.label">Erreichbarkeit</strong><span data-i18n="kontakt.info.hours.value">Mo–Fr, 9:00–17:00 Uhr</span></div>
           </li>
         </ul>
       </div>
@@ -132,11 +121,11 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <a href="index.html">Unternehmen</a><span class="sep">•</span>
-    <a href="rohstoffe.html">Rohstoffe</a><span class="sep">•</span>
-    <a href="produktionslinien.html">Produktionslinien</a><span class="sep">•</span>
-    <a href="kontakt.html">Kontakt</a><span class="sep">•</span>
-    <a href="impressum.html">Impressum</a>
+    <a href="index.html" data-i18n="nav.unternehmen">Unternehmen</a><span class="sep">•</span>
+    <a href="rohstoffe.html" data-i18n="nav.rohstoffe">Rohstoffe</a><span class="sep">•</span>
+    <a href="produktionslinien.html" data-i18n="nav.produktion">Produktionslinien</a><span class="sep">•</span>
+    <a href="kontakt.html" data-i18n="nav.kontakt">Kontakt</a><span class="sep">•</span>
+    <a href="impressum.html" data-i18n="nav.impressum">Impressum</a>
   </div>
   <p class="footer-bottom">© 2026 Miranti GmbH &amp; Co. KG</p>
 </footer>
